@@ -1,6 +1,8 @@
 # Oi 😚
-Salam kenal aku gwe ✌️
-Pengen jadi front-end developer 🤤
+#### Salam kenal aku gwe ✌️
+
+#### Pengen jadi front-end developer 🤤
+
 ![anu](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoU5wefQL9vXaGZg5xizcDREayeBHmxeSEduo4gnUaWNr_H4cBvm_CVQ0&s=10)
 <!--
 **schesterx64/schesterx64** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
